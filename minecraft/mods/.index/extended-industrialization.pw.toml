@@ -1,0 +1,26 @@
+filename = 'extended-industrialization-1.16.4-1.21.1.jar'
+name = 'Extended Industrialization'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Extended Industrialization 1.16.4-1.21.1'
+
+[download]
+hash = '213bfc18d144955f0aa9ea5cde08e81d6aa8fe69'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9094252
+project-id = 1068418
+
+[[x-prismlauncher-dependencies]]
+addonId = '405388'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1067672'
+type = 'REQUIRED'

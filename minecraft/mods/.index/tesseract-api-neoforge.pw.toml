@@ -1,0 +1,22 @@
+filename = 'tesseract-api-neoforge-1.12.19-1.21.1.jar'
+name = 'Tesseract API (NeoForge)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Tesseract API 1.12.19-1.21.1'
+
+[download]
+hash = '0d627fd71893c443eb2d4a5723885ef1ae25e1ed'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9303715
+project-id = 1067672
+
+[[x-prismlauncher-dependencies]]
+addonId = '405388'
+type = 'OPTIONAL'

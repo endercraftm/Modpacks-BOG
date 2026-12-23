@@ -1,8 +1,8 @@
 * 
 !.gitignore
 !config/
-!datapacks
-!defaultconfigs
-!kubejs
-!mods
+!datapacks/
+!defaultconfigs/
+!kubejs/
+!mods/
 !startserver.sh

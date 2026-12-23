@@ -14235,9 +14235,8 @@ hash = "40cafeea6c87559bfe1daa9e200a1b5033e66ca22504cf0631f2de5cd99ebe39"
 metafile = true
 
 [[files]]
-file = "mods/.index/create-aeronautics.pw.toml"
+file = "mods/.index/create-aeronautics.pw.toml.old"
 hash = "9600389c93752b8f4067ab6f0ef44ef0d1ce67c4a21969d78e41a7783223bec8"
-metafile = true
 
 [[files]]
 file = "mods/.index/create-aeroworks.pw.toml"
@@ -14255,9 +14254,8 @@ hash = "c676515afd80736d572d611eba7c18cdfdf70e7f9ea0bc3addd44e83c5ca56c0"
 metafile = true
 
 [[files]]
-file = "mods/.index/create-coasters-simulated.pw.toml"
+file = "mods/.index/create-coasters-simulated.pw.toml.old"
 hash = "cee1a74fcaa20a29866b8eac5fafd9afd55b6aa5abbf725b7029651bbfad70a5"
-metafile = true
 
 [[files]]
 file = "mods/.index/create-dragons-plus.pw.toml"
@@ -15150,9 +15148,8 @@ hash = "9e35ce8a0fbb8cbf978ca828eee2692008587340b80030e32d1cb2e43e917949"
 metafile = true
 
 [[files]]
-file = "mods/.index/more-overlays-updated.pw.toml"
+file = "mods/.index/more-overlays-updated.pw.toml.old"
 hash = "f7299192e6822400f1fb86f019485d873757912aa2cb75e0df2930d43cdcb6b1"
-metafile = true
 
 [[files]]
 file = "mods/.index/more-red.pw.toml"
@@ -15230,9 +15227,8 @@ hash = "9282e58a8248dc24b6e85b262e1ff2b842863e490ecb7516d4d40c398cfc6b5b"
 metafile = true
 
 [[files]]
-file = "mods/.index/not-enough-animations.pw.toml"
+file = "mods/.index/not-enough-animations.pw.toml.old"
 hash = "92e0d7fd872304c661244353f80d7518caf6879688fbfc8acdfea23276d27cb7"
-metafile = true
 
 [[files]]
 file = "mods/.index/not-enough-glyphs.pw.toml"
@@ -15690,9 +15686,8 @@ hash = "8accfff8e74bca1bcc19a3df1b86c680ecf3d5c664e80413fa7bf467a6d8dad8"
 metafile = true
 
 [[files]]
-file = "mods/.index/structory-towers.pw.toml"
+file = "mods/.index/structory-towers.pw.toml.old"
 hash = "a9f6793e4857d35970c06106d26d59b27ec3f29dd8c362d3efa999550d474b39"
-metafile = true
 
 [[files]]
 file = "mods/.index/structurize.pw.toml"

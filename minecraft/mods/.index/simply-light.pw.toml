@@ -1,0 +1,14 @@
+side = "both"
+name = "Simply Light"
+filename = "simplylight-1.5.3+1.21.1-b4.jar"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "d85bfed3824cb66d258acf11c73edaf11d583223"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6219029
+project-id = 300331

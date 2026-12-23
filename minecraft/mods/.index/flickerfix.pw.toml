@@ -1,0 +1,14 @@
+side = "both"
+name = "FlickerFix"
+filename = "flickerfix-1.21.1-6.1.0.jar"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "3eadf069d9eeb7fb4e2295828a8aaefe6691d96d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7413025
+project-id = 431430

@@ -4349,8 +4349,12 @@ file = "defaultconfigs/justdirethings-common.toml"
 hash = "b7fb2d2329725a6e9184497926980cd4ed966f5d3c291bc5f9a2f04c3f1307e2"
 
 [[files]]
+file = "doido.txt"
+hash = "5a81483d96b0bc15ad19af7f5a662e14b275729fbc05579b18513e7f550016b1"
+
+[[files]]
 file = "icon.png"
-hash = "e68cc4c98540b2b0b006f81f249b64ae5f71226a188439336be490bba49c8890"
+hash = "9a56416065ca5dc2d0685ab127455cfaac0bb427018dd66896f950e427c26e62"
 
 [[files]]
 file = "kubejs/README.md"

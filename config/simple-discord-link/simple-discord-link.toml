@@ -71,7 +71,7 @@
 		#Use Server Author for chat messages, instead of the real author information
 		useServerForChat = false
 		#The URL of the channel webhook to use for Chat Messages. Will be encrypted on first run
-		chatWebhook = "Ex5xzeuQspW7RvqNH1t0AHXXsDNBIuQA/8DBJ2sFwWw43ld35uGDjCMukjJG1BaWqe1RA7UjDVqDvtMAdWXbA2A7kr5uxxK8dB4OFQRBMhSq643fTu+AZR4aZQ59cAY0wte9AwuVqZmhrIQMU8z/SoYjOqoWJNdzQ6UkyRxqA9EBbYhuo1SD1i4h2ZnuG0Uw"
+		chatWebhook = ""
 		#The URL of the channel webhook to use for Server Messages. Will be encrypted on first run
 		eventsWebhook = ""
 		#The URL of the channel webhook to use for Console Messages. DOES NOT WORK FOR CONSOLE RELAY! Will be encrypted on first run

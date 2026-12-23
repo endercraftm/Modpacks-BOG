@@ -1,0 +1,17 @@
+{
+    "color": "#FFFF00",
+    "title": "Conquista 🏆",
+    "url": null,
+    "author": {
+        "name": "%player_name%",
+        "icon_url": "%player_avatar%",
+        "url": null
+    },
+    "description": "%message_contents%",
+    "thumbnail": {
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTjIOa4cNRDcBcb3Xbhr_X7q63xRdmD4LtWuAK30yF9w&s=10"
+    },
+    "fields": null,
+    "image": null,
+    "timestamp": 0
+}

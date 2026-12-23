@@ -1,0 +1,17 @@
+{
+    "color": "#4A4A4A",
+    "title": "Aberta down 💥",
+    "url": null,
+    "author": {
+        "name": "%player_name%",
+        "icon_url": "%player_avatar%",
+        "url": null
+    },
+    "description": "%message_contents%",
+    "thumbnail": {
+        "url": "https://minotar.net/avatar/Skeleton"
+    },
+    "fields": null,
+    "image": null,
+    "timestamp": 0
+}
